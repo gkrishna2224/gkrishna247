@@ -1,11 +1,18 @@
-# Krishnamoorthi G
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Krishnamoorthi%20G&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20Django%20%7C%20React%20%7C%20Flask%20%7C%20Machine%20Learning&descSize=16&descAlignY=55" width="100%" />
 
-[![Profile Views](https://komarev.com/ghpvc/?username=gkrishna247&color=blue)](https://github.com/gkrishna247)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/gkrishna247)
+![Profile Views](https://komarev.com/ghpvc/?username=gkrishna247&color=brightgreen&style=flat-square)
+
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full-stack+web+applications+with+Django+and+React;Applied+machine+learning+with+TensorFlow+and+scikit-learn;Interactive+front-end+experiences+with+React+and+Three.js)](https://git.io/typing-svg)
+
+</div>
+
+---
+
+## About
 
 Computer science student building across Django, React, Flask, and applied machine learning, with the strongest repository evidence in campus resource management systems, interactive portfolio experiences, and forecasting workflows.
-
-## Overview
 
 My public repositories show three recurring areas of work:
 - Full-stack web applications built with Django and React
@@ -13,6 +20,20 @@ My public repositories show three recurring areas of work:
 - Front-end and interactive browser work using React, Vite, Three.js, and modular JavaScript
 
 Portfolio: [gkrishna247.github.io](https://gkrishna247.github.io)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/gkrishna247)
+
+---
+
+## Skills and Technologies
+
+<div align="center">
+
+[![My Skills](https://skillicons.dev/icons?i=python,javascript,java,c,html,css,django,react,flask,tensorflow,vite,threejs,numpy,materialui,github,githubactions&perline=10)](https://skillicons.dev)
+
+</div>
+
+---
 
 ## Projects
 
@@ -41,63 +62,28 @@ Stack: Python, Django, HTML, CSS, JavaScript, WhiteNoise
 
 This project is a peer-to-peer rental marketplace built as a server-rendered Django application. The repository includes item and booking models, category-based browsing, authentication flows, dashboard views, and booking approval logic for a marketplace-style product workflow.
 
-## Skills and Technologies
+---
 
-### Languages
-- Python
-- JavaScript
-- Java
-- C
-- HTML
-- CSS
-- TeX
+<table>
+  <tr>
+    <td width="33%">
+      <img src="https://github-readme-stats.vercel.app/api?username=gkrishna247&show_icons=true&theme=tokyonight&hide_border=true" width="100%" />
+    </td>
+    <td width="33%">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gkrishna247&layout=compact&theme=tokyonight&hide_border=true" width="100%" />
+    </td>
+    <td width="33%">
+      <img src="https://streak-stats.demolab.com/?user=gkrishna247&theme=tokyonight&hide_border=true" width="100%" />
+    </td>
+  </tr>
+</table>
 
-### Frameworks and Libraries
-- Django
-- Django REST Framework
-- React
-- Vite
-- Flask
-- Material UI
-- TensorFlow
-- Keras
-- scikit-learn
-- pandas
-- NumPy
-- Framer Motion
-- Three.js
-- @react-three/fiber
-- Axios
+<div align="center">
 
-### Cloud, Deployment, and Tooling
-- GitHub Actions
-- GitHub Pages
-- WhiteNoise
-- Gunicorn
-- Ruff
-- Vitest
-- Playwright
-- ESLint
-- uv
+[![trophy](https://github-profile-trophy.vercel.app/?username=gkrishna247&theme=tokyonight&no-frame=true&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
 
-## Engineering Signals
+</div>
 
-Selected repositories show:
-- Modular backend architecture with validators, permissions, and audit logging
-- Front-end projects with build tooling, testing, and deployment workflows
-- Notebook-based ML experimentation connected to deployable web apps
-- Documentation beyond a minimal README in stronger repositories such as the campus resource system and design portfolio
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=gkrishna247&theme=tokyo-night&hide_border=true" width="100%" />
 
-## Links
-
-- GitHub: [github.com/gkrishna247](https://github.com/gkrishna247)
-- LinkedIn: [linkedin.com/in/gkrishna247](https://linkedin.com/in/gkrishna247)
-- Email: [krishnamoorthitech2224@gmail.com](mailto:krishnamoorthitech2224@gmail.com)
-- Portfolio: [gkrishna247.github.io](https://gkrishna247.github.io)
-
-## GitHub Activity
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gkrishna247&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/gkrishna247)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gkrishna247&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/gkrishna247)
-[![GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=gkrishna247&theme=tokyo-night&hide_border=true)](https://github.com/gkrishna247)
-[![GitHub Streak](https://streak-stats.demolab.com/?user=gkrishna247&theme=algolia&border_radius=5.5&short_numbers=true)](https://git.io/streak-stats)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" />
