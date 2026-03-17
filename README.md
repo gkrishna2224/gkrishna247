@@ -117,4 +117,4 @@ class KrishnamoorthiG:
 
 <!-- ===== FOOTER ===== -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:70a5fd&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:70a5fd&height=120&section=footer" width="100%" alt="" />
